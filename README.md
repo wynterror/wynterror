@@ -1,4 +1,4 @@
-### Highlights
+### Abt me
 
 - **Oct 2025** — 1st Place, [Web3 Knowledge Competition](https://startupdanang.vn/chung-ket-cuoc-thi-rung-chuong-web3-lan-toa-tinh-than-doi-moi-khoi-nguon-tri-thuc-so) · Tether & Bybit, Da Nang.
 
