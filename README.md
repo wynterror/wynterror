@@ -18,7 +18,7 @@ Based in Da Nang, Vietnam, with 5 years of experience in the blockchain and Web3
 
 ### Tools & interests
 
-**Building with:** `Python` · `PostgreSQL` · `Docker` · `REST APIs` · `Excel` · `PowerShell`
+**Building with:** `Python` · `Solidity` ·
 
 **Exploring:** AI agents · LLM engineering · Robotics · DeFi · Financial technology
 
