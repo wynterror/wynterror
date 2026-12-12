@@ -5,7 +5,7 @@
 
 - **Blockchain & Web3** — Research, communities, and emerging technology. 
 
-| When | Highlight |
+|  |  |
 | :-- | :-- |
 | **Oct 2025** | 🥇 1st Place — [Web3 Knowledge Competition](https://startupdanang.vn/chung-ket-cuoc-thi-rung-chuong-web3-lan-toa-tinh-than-doi-moi-khoi-nguon-tri-thuc-so) · Tether & Bybit, Da Nang |
 | **Dec 2025** | 🥈 2nd Place — [Solana Superteam Vietnam Recap Bounty](https://earn.superteam.fun/listing/mapping-vietnams-top-trading-groups-and-vip-traders) · Mapping Vietnam's Top Trading Groups |
