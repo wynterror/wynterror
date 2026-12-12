@@ -1,14 +1,6 @@
 
 # Abt me 👋
 
-**AI & Automation · Blockchain & Web3 · **
-
-*Learning by building things that are useful in the real world.*
-
-</div>
-
----
-
 ### What I'm into
 
 - **Blockchain & Web3** — Research, communities, and emerging technology. 
