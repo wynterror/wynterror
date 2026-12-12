@@ -1,7 +1,7 @@
 
-# Hi, I'm Thang 👋
+# Abt me 👋
 
-**AI & Automation · Blockchain & Web3 · Practical Projects**
+**AI & Automation · Blockchain & Web3 · **
 
 *Learning by building things that are useful in the real world.*
 
@@ -11,11 +11,7 @@
 
 ### What I'm into
 
-
-- **Blockchain & Web3** — Research, communities, and emerging technology.
-- **Building & Learning** — Turning ideas into working projects.
-
-### Selected highlights
+- **Blockchain & Web3** — Research, communities, and emerging technology. 
 
 | When | Highlight |
 | :-- | :-- |
