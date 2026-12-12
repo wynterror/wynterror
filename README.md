@@ -1,4 +1,4 @@
-# Hi, I'm Thang.
+////////# Hi, I'm Thang.
 
 **Applied AI · Automation · Data Systems · Web3**
 
@@ -20,8 +20,8 @@ Based in Da Nang, Vietnam, with 5 years of experience in the blockchain and Web3
 
 **Building with:** `Python` · `PostgreSQL` · `Docker` · `REST APIs` · `Excel` · `PowerShell`
 
-**Exploring:** AI agents · LLM engineering · Robotics · Solana · DeFi · Financial technology
+**Exploring:** AI agents · LLM engineering · Robotics · DeFi · Financial technology
 
 ---
 
-*Build useful systems. Automate repetitive work. Keep learning.*
+
