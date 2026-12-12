@@ -1,4 +1,4 @@
-////////# Hi, I'm Thang.
+# Hi, I'm Thang.
 
 **Applied AI · Automation · Data Systems · Web3**
 
